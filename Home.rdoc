@@ -1,0 +1,5 @@
+*AnalyzeMe*
+
+Стабильная версия: http://analyzeme-master.herokuapp.com/
+
+Рабочая версия: http://analyzeme-dev.herokuapp.com/
