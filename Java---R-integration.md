@@ -89,3 +89,12 @@ double[][] inverse = caller.getParser().getAsDoubleMatrix("s", 2, 2);
 Создается массив целых чисел x размером 1000, затем этот массив передается в R, вычисляются значения x^2 и новый массив обрабатывается Java. Так как операции, выполняемые со стороны R, не влияют на результаты производительности средств интеграции, предпочтительными являются небольшие расчеты. Операции повторяются 100 раз для каждой библиотеки.            
 Статистика времени, потребляемого алгоритмами (в миллисекундах):              
 ![Статистика времени, потребляемого алгоритмами (в миллисекундах):](https://cloud.githubusercontent.com/assets/15158486/10882854/2db3bbe4-817f-11e5-9f45-c9f5047a62eb.png)
+
+## **Полезные ссылки**
+## **Полезные ссылки**
+[rJava как начать работу](http://www.codophile.com/how-to-integrate-r-with-java-using-rjava/)
+[rServe как начать работу](http://www.codophile.com/how-to-integrate-r-with-java-using-rserve/)
+[RCaller: A Software Library for Calling R from Java](http://sciencedomain.org/abstract/4838)
+[Rserve](https://rforge.net/Rserve/)
+[rJava](https://www.rforge.net/rJava/)
+[JRI](https://www.rforge.net/JRI/)
