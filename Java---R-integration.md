@@ -92,9 +92,9 @@ double[][] inverse = caller.getParser().getAsDoubleMatrix("s", 2, 2);
 
 ## **Полезные ссылки**
 ## **Полезные ссылки**
-[rJava как начать работу](http://www.codophile.com/how-to-integrate-r-with-java-using-rjava/)
-[rServe как начать работу](http://www.codophile.com/how-to-integrate-r-with-java-using-rserve/)
-[RCaller: A Software Library for Calling R from Java](http://sciencedomain.org/abstract/4838)
-[Rserve](https://rforge.net/Rserve/)
-[rJava](https://www.rforge.net/rJava/)
-[JRI](https://www.rforge.net/JRI/)
+[rJava как начать работу](http://www.codophile.com/how-to-integrate-r-with-java-using-rjava/)     
+[rServe как начать работу](http://www.codophile.com/how-to-integrate-r-with-java-using-rserve/)      
+[RCaller: A Software Library for Calling R from Java](http://sciencedomain.org/abstract/4838)      
+[Rserve](https://rforge.net/Rserve/)     
+[rJava](https://www.rforge.net/rJava/)     
+[JRI](https://www.rforge.net/JRI/)     
