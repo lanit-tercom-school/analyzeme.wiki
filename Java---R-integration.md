@@ -91,7 +91,6 @@ double[][] inverse = caller.getParser().getAsDoubleMatrix("s", 2, 2);
 ![Статистика времени, потребляемого алгоритмами (в миллисекундах):](https://cloud.githubusercontent.com/assets/15158486/10882854/2db3bbe4-817f-11e5-9f45-c9f5047a62eb.png)
 
 ## **Полезные ссылки**
-## **Полезные ссылки**
 [rJava как начать работу](http://www.codophile.com/how-to-integrate-r-with-java-using-rjava/)     
 [rServe как начать работу](http://www.codophile.com/how-to-integrate-r-with-java-using-rserve/)      
 [RCaller: A Software Library for Calling R from Java](http://sciencedomain.org/abstract/4838)      
