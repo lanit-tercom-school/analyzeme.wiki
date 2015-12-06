@@ -3,7 +3,7 @@
 Описание паттерна Factory c примером http://www.tutorialspoint.com/design_pattern/factory_pattern.htm
 ### Краткое описание реализации патерна в нашем проекте
 
-![](http://www.plantuml.com/plantuml/img/ZP6nIWD1443x-Oef8_5-G2mYWOY5dPrORFOcOM5lDjpEePSeM8Yjlt8Mug4_CVT7heOBv42IRfZXFHxC98effIeyW3ZnX5DlOgI86LwmyMvDEAlOYWiCO7zlV_jwJVrwPgo4ijx0U7309Ka_ZwAKZfSxrqszeXDuGhXYeN9XB0srk074iMF1gV5sb8TgdkfkxqvtK-Bxf4iVviPVcmTNLCLHu1xd-6XkM7d-cENXdhFzX3FidlN3wBUs-gbDzwfjztQGtMPiMMqEmvuMaltpZcHvIOxtv6hrInkO4EVfpJy0)
+![](http://www.plantuml.com/plantuml/img/ZP71IiD0443lynLphDJyWFHG4IeUl7ahFKmtsxAmcIt919lMGW_YrL-91p7eJqp-oCMIGWFIteOPtkF1Z0kXNChC0uWJR_6MoRkDnKd9HbnW0EEfAFxsrSPswmaP2NcrXM7lW4ihtJme97UyFBgUgfMzWXt20ulD5sHiNujRG1mw5hmZRmPfAEUnQJgxFawHxvBkVPYJVwIroyhi8l24StmnrwySlIHfUERaDE46sxr-alveerzQjs_QjEzdsKF6WTNwFEpjGf9_tX4jhz7n4LsDVciDOyjfVEul)
 
 В проекте есть:
 
