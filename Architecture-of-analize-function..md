@@ -1,11 +1,11 @@
 # Архитектура анализаторов
 Архитектура класса функций анализаторов основывается на паттерне Factory.
 Описание паттерна Factory c примером http://www.tutorialspoint.com/design_pattern/factory_pattern.htm
-### Краткое описание реализации патерна в нашем проекте
+### Краткое описание реализации патерна в нашем проекте:
 
 ![](http://www.plantuml.com/plantuml/img/ZP71IiD0443lynLphDJyWFHG4IeUl7ahFKmtsxAmcIt919lMGW_YrL-91p7eJqp-oCMIGWFIteOPtkF1Z0kXNChC0uWJR_6MoRkDnKd9HbnW0EEfAFxsrSPswmaP2NcrXM7lW4ihtJme97UyFBgUgfMzWXt20ulD5sHiNujRG1mw5hmZRmPfAEUnQJgxFawHxvBkVPYJVwIroyhi8l24StmnrwySlIHfUERaDE46sxr-alveerzQjs_QjEzdsKF6WTNwFEpjGf9_tX4jhz7n4LsDVciDOyjfVEul)
 
-В проекте есть:
+**В проекте есть:**
 
 1.Интерфейс `AnalyzeFunction`, который описывает общую структуру всех функции-анализаторов. (Пока в у фунции-анализатора обязательно должен быть только метод `int Calc(double [],double [])`)
 
@@ -13,7 +13,7 @@
 
 3. Классы функций-анализаторов. 
 
-Чтобы создать создать объект класса функции-анализатора(Например `GlobalMaximum`):
+**Чтобы создать создать объект класса функции-анализатора(Например `GlobalMaximum`):**
 
 1.Создать фабрику.
 
