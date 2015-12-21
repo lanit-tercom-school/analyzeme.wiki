@@ -1,32 +1,26 @@
-### Обычная кнопка
+### Button primary
 
 ```cpp 
-<a href="action" class="btn btn-primary btn-lg"> <i class="glyphicon ..."></i><span class="network-name"> Name </span></a>
+<a href="address" class="btn btn-primary btn-lg"><span class="network-name">Name</span></a>
 ```
 glyphicon - значок рядом с кнопкой
 
 ### Кнопка на верхней панели 
 ```cpp 
-<a href="action" type="button" class="btn btn-primary navbar-btn"><i class="glyphicon ..."></i>Name</a>
+<a href="address" type="button" class="btn btn-info btn-lg">Name</a>
 ```
 
-### Верхняя панель
+### Add file button
 ```cpp 
-<!-- Navigation -->
-    <nav class="navbar navbar-default navbar-fixed-top topnav" role="navigation">
-        <div class="container topnav">
-            <!-- Brand and toggle get grouped for better mobile display -->
-            <div class="navbar-header">
-                
-                <a class="navbar-brand topnav" href="index">AnalyzeMe</a>
-                <a href="action" type="button" class="btn btn-primary navbar-btn"><i class="glyphicon glyphicon-log-in"></i> Button Name</a>
-            </div>
-<!-- /.navbar-collapse -->
-        </div>
-        <!-- /.container -->
-    </nav>
+<a href="address" class="btn btn-primary btn-lg"><i class="glyphicon glyphicon-file"></i> <span class="network-name"> Add file</span></a>
+                            
 ```
-### Текст
+### Текст (темно-серый)
 ```cpp 
-<h3>Text</h3>
+<p class="h4 text-primary">Text</p>
+```
+
+### Текст (белый, подписи)
+```cpp 
+<p class="h5 text-info">Text</p>
 ```
