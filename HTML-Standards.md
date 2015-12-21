@@ -19,12 +19,12 @@
 ```cpp 
 <a href="address" class="btn btn-primary btn-lg"><i class="glyphicon glyphicon-file"></i> <span class="network-name"> Add file</span></a>               
 ```
-### Текст (темно-серый)
+### Text (dark grey)
 ```cpp 
 <p class="h4 text-primary">Text</p>
 ```
 
-### Текст (белый, подписи)
+### Text (white, for inscriptions)
 ```cpp 
 <p class="h5 text-info">Text</p>
 ```
