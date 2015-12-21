@@ -3,7 +3,10 @@
 ```cpp 
 <a href="address" class="btn btn-primary btn-lg"><span class="network-name">Name</span></a>
 ```
-glyphicon - значок рядом с кнопкой
+### OK button
+```cpp 
+<a href="address" class="btn btn-primary btn-lg"><i class="glyphicon glyphicon-ok"></i> <span class="network-name"> Name</span></a>               
+```
 
 ### Кнопка на верхней панели 
 ```cpp 
@@ -12,8 +15,7 @@ glyphicon - значок рядом с кнопкой
 
 ### Add file button
 ```cpp 
-<a href="address" class="btn btn-primary btn-lg"><i class="glyphicon glyphicon-file"></i> <span class="network-name"> Add file</span></a>
-                            
+<a href="address" class="btn btn-primary btn-lg"><i class="glyphicon glyphicon-file"></i> <span class="network-name"> Add file</span></a>               
 ```
 ### Текст (темно-серый)
 ```cpp 
