@@ -8,9 +8,9 @@
 ```cpp 
 <a href="address" class="btn btn-primary btn-lg"><i class="glyphicon glyphicon-ok"></i> <span class="network-name"> Name</span></a>               
 ```
-Весь набор значков здесь http://getbootstrap.com/components/
+Весь набор glyphicon здесь http://getbootstrap.com/components/
 
-### Кнопка на верхней панели 
+### Navbar button 
 ```cpp 
 <a href="address" type="button" class="btn btn-info btn-lg">Name</a>
 ```
