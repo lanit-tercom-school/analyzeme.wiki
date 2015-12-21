@@ -20,12 +20,12 @@
 <a href="address" class="btn btn-primary btn-lg"><i class="glyphicon glyphicon-file"></i> <span class="network-name"> Add file</span></a>               
 ```
 ### Text
-#Dark grey
+#####Dark grey
 ```cpp 
 <p class="h4 text-primary">Text</p>
 ```
 
-#White (for inscriptions)
+#####White (for inscriptions)
 ```cpp 
 <p class="h5 text-info">Text</p>
 ```
