@@ -3,10 +3,12 @@
 ```cpp 
 <a href="address" class="btn btn-primary btn-lg"><span class="network-name">Name</span></a>
 ```
+
 ### OK button
 ```cpp 
 <a href="address" class="btn btn-primary btn-lg"><i class="glyphicon glyphicon-ok"></i> <span class="network-name"> Name</span></a>               
 ```
+Весь набор значков здесь http://getbootstrap.com/components/
 
 ### Кнопка на верхней панели 
 ```cpp 
