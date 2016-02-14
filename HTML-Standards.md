@@ -14,6 +14,7 @@
 ```cpp 
 <a href="address" type="button" class="btn btn-info btn-lg">Name</a>
 ```
+file:///C:/Users/%D0%95%D0%BB%D0%B5%D0%BD%D0%B0/Dropbox/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%D1%8B/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%202016-02-15%2000.51.07.png
 
 ### Add file button
 ```cpp 
