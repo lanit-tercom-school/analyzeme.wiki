@@ -14,7 +14,7 @@
 ```cpp 
 <a href="address" type="button" class="btn btn-info btn-lg">Name</a>
 ```
-file:///E:/AnalyzeMe/1.png
+
 ### Add file button
 ```cpp 
 <a href="address" class="btn btn-primary btn-lg"><i class="glyphicon glyphicon-file"></i> <span class="network-name"> Add file</span></a>               
