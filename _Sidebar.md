@@ -3,7 +3,8 @@
 1. Coding Guidelines
  - [Java](Coding Guidelines)
  - [Html](HTML-Standards)
-1. Architecture
+
+### Architecture
  - [Analyzers](Architecture of analize function)
  - [[Пользователи, проекты и файлы]]
 
