@@ -1,0 +1,16 @@
+## Development
+1. [[Project structure]]
+1. Coding Guidelines
+ - [Java](Coding Guidelines)
+ - [Html](HTML-Standards)
+1. Architecture
+ - [Analyzers](Architecture of analize function)
+ - [[Пользователи, проекты и файлы]]
+
+### R
+ - [[Java R integration]]
+
+##Random
+1. [[Interpolation]]
+1. [Charts comparison](displaying graphs control)
+1. [[What is Servlet?]]
