@@ -5,11 +5,11 @@
  - [Java](Coding Guidelines)
  - [Html](HTML-Standards)
 
-### Architecture
+## Architecture
  - [Analyzers](Architecture of analize function)
  - [[Пользователи, проекты и файлы]]
 
-### R
+## R
  - [[Java R integration]]
 
 ##Random
