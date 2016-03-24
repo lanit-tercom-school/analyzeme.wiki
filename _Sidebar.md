@@ -10,7 +10,7 @@
  - [[Пользователи, проекты и файлы]]
 
 ### R
- - [[Java R integration]]
+ - [[Java R classic integration]]
 
 ##Random
 1. [[Interpolation]]
