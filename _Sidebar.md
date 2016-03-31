@@ -11,6 +11,7 @@
 
 ### R
  - [[Java R classic integration]]
+ - [[RConfiguration]]
 
 ##Random
 1. [[Interpolation]]
