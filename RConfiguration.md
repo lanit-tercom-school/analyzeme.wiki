@@ -1,0 +1,3 @@
+#RConfiguration
+###Диаграмма классов для сохранения настроек R-обработчика
+![](http://www.plantuml.com:80/plantuml/png/bL513e8m4BplA_P8K_c1DnCYDuClg5Xg8sbDMxaWVxSYI85oyDRPcTtPdUR5GQjAYgTXJcgrVwKf5cTk6ZwhGnxHPUpEvsK0aCfnKx6IuwAb1TfeUKNBNLOpaLoqhZbJ1EZmGZ4m13eeQsPjR1Di0TEne_9o3wqpKWcyQUiczD360SKDJroRqfZTPZrSONUU5XZV7tiI-9yyJXRS0CN0XlAZ7vK4O-VodfrYMd-4JodzdVYDYKPalMMa71v7_WgnUmC0)
