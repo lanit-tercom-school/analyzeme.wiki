@@ -85,6 +85,25 @@ _Класс_ взаимодействует с _видом_ через API св�
 [вверх](#top)
 ***
 ##Шаблон##
+![Шаблон](https://angular.io/resources/images/devguide/architecture/template.png)
+
+Мы описываем вид компонента с помощью **_шаблона_**. Шаблон - HTML-форма, говорящая Angular, как отрисовывать компонент.
+Шаблон выглядит, как обычный HTML, но с некоторыми добавлениями:
+>hero-list.component.html
+```html
+<h2>Hero List</h2>
+<p><i>Pick a hero from the list</i></p>
+<div *ngFor="#hero of heroes" (click)="selectHero(hero)">
+  {{hero.name}}
+</div>
+<hero-detail *ngIf="selectedHero" [hero]="selectedHero"></hero-detail>
+```
+
+Все, что не есть HTML теги - элементы [синтаксиса шаблонов Angular 2](https://angular.io/docs/ts/latest/guide/template-syntax.html).
+Обратим внимание на `<hero-detail>` тэг - кастомный тэг, маркирующий `HeroDetailComponent`.
+
+[вверх](#top)
+***
 ##Мета-данные##
 ##Привязка данных##
 ##Сервис##
