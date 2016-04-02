@@ -40,6 +40,50 @@
 [вверх](#top)
 ***
 ##Компонент##
+
+![Компонент](https://angular.io/resources/images/devguide/architecture/hero-component.png)
+
+Мы прописываем логику приложения, поддерживающую _вид_(**_view_**) компонента, внутри класса.
+_Класс_ взаимодействует с _видом_ через API свойств и методов. 
+
+`HeroListComponent`, например, может иметь свойство `heroes`, возвращающее массив героев, полученный от сервиса. Компонент может иметь метод `onSelect()`, который устанавливает свойство `selectedHero`, когда пользователь щелкает по герою из этого списка. [Демонстрация на plnkr.co](http://embed.plnkr.co/7FukTB/)
+
+>hero-list.component.js
+```javascript
+(function(app) {
+  /* global ng */
+  function Hero(id, name) {
+    this.id = id;
+    this.name = name;
+  }
+  app.HeroListComponent =
+    ng.core.Class({
+      constructor: function() {
+        this.selectedHero = null;
+        this.heroes = [
+                { "id": 11, "name": "Mr. Nice" },
+                { "id": 12, "name": "Narco" },
+                { "id": 13, "name": "Bombasto" },
+                { "id": 14, "name": "Celeritas" },
+                { "id": 15, "name": "Magneta" },
+                { "id": 16, "name": "RubberMan" },
+                { "id": 17, "name": "Dynama" },
+                { "id": 18, "name": "Dr IQ" },
+                { "id": 19, "name": "Magma" },
+                { "id": 20, "name": "Tornado" }
+              ];
+      },
+      onSelect : function(hero) {
+          this.selectedHero = hero;
+      }
+    });
+})(window.app || (window.app = {}));
+```
+
+Также, есть такая вещь, как [Lifecycle hooks](https://angular.io/docs/ts/latest/guide/lifecycle-hooks.html), позволяющая обрабатывать события компонента(такие, как инициализация, изменение данных и т.п.).
+
+[вверх](#top)
+***
 ##Шаблон##
 ##Мета-данные##
 ##Привязка данных##
