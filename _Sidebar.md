@@ -9,6 +9,9 @@
  - [Analyzers](Architecture of analize function)
  - [[Пользователи, проекты и файлы]]
 
+### Angular 2
+ - [[Angular 2 in JavaScript]]
+
 ### R
  - [[Java R classic integration]]
  - [[RConfiguration]]
