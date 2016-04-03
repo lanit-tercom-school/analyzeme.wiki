@@ -48,7 +48,7 @@ _Класс_ взаимодействует с _видом_ через API св�
 
 `HeroListComponent`, например, может иметь свойство `heroes`, возвращающее массив героев, полученный от сервиса. Компонент может иметь метод `onSelect()`, который устанавливает свойство `selectedHero`, когда пользователь щелкает по герою из этого списка. [Демонстрация на plnkr.co](http://embed.plnkr.co/7FukTB/)
 
->hero-list.component.js
+>hero-list.component.js<a name="hero-list"></a>
 ```javascript
 (function(app) {
   /* global ng */
@@ -105,6 +105,40 @@ _Класс_ взаимодействует с _видом_ через API св�
 [вверх](#top)
 ***
 ##Мета-данные##
+
+![Мета-данные](https://angular.io/resources/images/devguide/architecture/metadata.png)
+
+Мета-данные говорят Angular как обрабатывать класс.
+
+На самом деле, [`HeroListComponent`](#hero-list) - не Angular 2 компонент, а просто класс. И он не станет компонентом, пока мы не скажем об этом Angular, прицепив мета-данные к нему.
+
+>hero-list.component.js
+```javascript
+app.HeroListComponent =
+    ng.core.Component({
+      "selector" : 'hero-list',
+      "templateUrl" : "app/templates/hero-list.component.html",
+      "styleUrls" : ["app/css/hero-list.component.css"],
+      "directives" : [app.HeroDetailComponent],
+      "providers" :   [app.HeroService]
+    })
+    .Class({...});
+```
+
+`ng.core.Component` - декоратор, помечающий класс как класс-компонент. Он принимает конфигурационный объект, содержащий информацию, нужную Angular для создания компонента и его представления.
+
+Перечислим несколько возможных пунктов конфигурационного объекта:
+
+* `selector` - css селектор, говорящий Angular создать и вставить компонент везде, где будет найден тег `<hero-list>` в родительском HTML.
+* `templateUrl` - адрес файла шаблона компонента.
+* `styleUrls` - массив адресов файлов стилей компонента.
+* `directives` - массив компонент, используемых в данной компоненте.
+* `providers` - массив _поставщиков инъекций зависимостей_(dependency injection providers) для сервисов, используемых в компоненте. Это способ сказать Angular, что конструктор нашего компонента требует `HeroService` с помощью которого получит список героев для показа в списке.
+
+Шаблон, мета-данные и компонент вместе описывают представление.
+
+[вверх](#top)
+***
 ##Привязка данных##
 ##Сервис##
 ##Директива##
