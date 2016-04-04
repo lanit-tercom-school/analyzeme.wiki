@@ -17,9 +17,12 @@
  - [[Java R classic integration]]
  - [[RConfiguration]]
 
+### Вычисляемые статистики
+ - [[Общая схема вычисляемых функций]]
+ - [[Вычисляемые статистики по умолчанию]]
+
 ##Random
 1. [[Interpolation]]
 1. [Charts comparison](displaying graphs control)
 1. [[What is Servlet?]]
 1. [[Ace-editor]]
-1. [[Вычисляемые статистики по умолчанию]]
