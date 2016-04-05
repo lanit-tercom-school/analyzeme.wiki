@@ -12,7 +12,6 @@
 ### Angular 2
  - [[Angular 2 in JavaScript]]
  - [[Learning resources, etc.]]
- - [[Tour of Heroes tutorial in JavaScript]]
 
 ### R
  - [[Java R classic integration]]
