@@ -15,6 +15,7 @@
 
 ### R
  - [[Java R classic integration]]
+ - [[Renjin (R in JVM)]]
  - [[RConfiguration]]
 
 ### Вычисляемые статистики
