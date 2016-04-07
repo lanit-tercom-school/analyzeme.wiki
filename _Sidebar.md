@@ -17,6 +17,7 @@
  - [[Java R classic integration]]
  - [[Renjin (R in JVM)]]
  - [[R integration architecture]]
+ - [[R scripts]]
  - [[RConfiguration]]
 
 ### Вычисляемые статистики
