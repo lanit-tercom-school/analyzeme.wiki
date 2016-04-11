@@ -69,7 +69,8 @@
               "title":"region",
               "name":"Район",
               "description":"наименование района",
-              "dimension":30,"is_primary":false
+              "dimension":30,
+              "is_primary":false
           },
           {
               "data_type":"Строка",
@@ -90,7 +91,8 @@
               "title":"obj_reestr_num",
               "name":"Реестровый номер",
               "description":"реестровый номер объекта",
-              "dimension":30,"is_primary":false
+              "dimension":30,
+              "is_primary":false
           },
           {
               "data_type":"Строка",
@@ -112,35 +114,40 @@
               "title":"obj_kd_nmb",
               "name":"Кадастровый номер",
               "description":"кадастровый номер объекта",
-              "dimension":25,"is_primary":false
+              "dimension":25,
+              "is_primary":false
           },
           {
               "data_type":"Текст",
               "title":"obj_dolya_spb",
               "name":"Доля Санкт-Петербурга в праве",
               "description":"доля СПб в праве на объект",
-              "dimension":30,"is_primary":false
+              "dimension":30,
+              "is_primary":false
           },
           {
               "data_type":"Строка",
               "title":"obj_use",
               "name":"Использование",
               "description":"использование объекта",
-              "dimension":200,"is_primary":false
+              "dimension":200,
+              "is_primary":false
           },
           {
               "data_type":"Дробное число",
               "title":"cost",
               "name":"Остаточная стоимость",
               "description":"остаточная стоимость",
-              "dimension":null,"is_primary":false
+              "dimension":null, 
+              "is_primary":false
           },
           {
               "data_type":"Дата",
               "title":"cost_date",
               "name":"На дату",
               "description":"Дата оценки",
-              "dimension":null,"is_primary":false
+              "dimension":null,
+              "is_primary":false
           },
           {
               "data_type":"Дробное число",
@@ -162,7 +169,8 @@
               "title":"obj_id",
               "name":"Уникальный код",
               "description":"Уникальный код",
-              "dimension":null,"is_primary":true
+              "dimension":null,
+              "is_primary":true
            }]
     }
 
