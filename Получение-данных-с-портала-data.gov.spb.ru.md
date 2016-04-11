@@ -222,7 +222,7 @@
 `GET http://data.gov.spb.ru/api/v1/datasets/78/latest/data/`
 
 **Ответ**
-    [
+     [
          {
           "num_id":1,
           "row":
