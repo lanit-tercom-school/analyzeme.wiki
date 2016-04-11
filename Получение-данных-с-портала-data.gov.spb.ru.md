@@ -9,5 +9,7 @@
 
 Запрос в командной строке -- самый быстрый способ получить данные с портала через API:
 
-## curl http://data.gov.spb.ru/api/v1/datasets/78/versions/13/data/ -H 'Authorization: Token 9944b09199c62bcf9418ad846dd0e4bbdfc6ee4b’
+*curl http://data.gov.spb.ru/api/v1/datasets/78/versions/13/data/ -H 'Authorization: Token 9944b09199c62bcf9418ad846dd0e4bbdfc6ee4b’*
+
+Ссылка меняется в зависимости от того, какой набор данных нужно получить. 
 
