@@ -27,6 +27,9 @@
  - [[Анализ временных рядов]]
  - [[Критерий Стьюдента]]
 
+### Источники данных
+- [[data.gov.spb.ru]]
+
 ##Random
 1. [[Interpolation]]
 1. [Charts comparison](displaying graphs control)
