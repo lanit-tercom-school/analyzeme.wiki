@@ -7,6 +7,7 @@
 
 ### Architecture
  - [Analyzers](Architecture of analize function)
+ - [[Analyzers (version 2)]]
  - [[Пользователи, проекты и файлы]]
 
 ### Angular 2
