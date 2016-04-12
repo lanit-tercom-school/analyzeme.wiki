@@ -12,6 +12,7 @@
 ### Angular 2
  - [[Angular 2 in JavaScript]]
  - [[Learning resources, etc.]]
+ - [[Angular 2 приложение проектов]]
 
 ### R
  - [[Java R classic integration]]
