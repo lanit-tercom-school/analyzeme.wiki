@@ -1,6 +1,4 @@
-Интерфейс IAnalayzer представляет собой единственную функцию, на вход которой подается набор DataSet - ов (в реальности пока наши анализаторы будут требовать только один)
-
-DataSet будет иметь функцию извлечения списка точек.
+Интерфейс IAnalayzer представляет собой единственную функцию, на вход которой подается набор массивов точек (в реальности пока наши анализаторы будут требовать только один)
 
 Точка представляет из себя пару (x,y).
 
@@ -12,4 +10,6 @@ private T2 y;
 
 ```
 
-![@startuml class AnalyzerFactory { getAnalyzer(analyzerName:String):IAnalyzer }  interface IAnalyzer { analyze(data:List<DataSet>):String }  note left of IAnalyzer : returning String should\nhave a JSON object in it   class GlobalMax { analyze(data:List<DataSet>):String }  class GlobalMin { analyze(data:List<DataSet>):String }  class LinearRegressionAnalyzer { analyze(data:List<DataSet>):String }  IAnalyzer <|-- GlobalMax IAnalyzer <|-- GlobalMin IAnalyzer <|-- LinearRegressionAnalyzer AnalyzerFactory --> IAnalyzer DataSet <--IAnalyzer    class DataSet { ...  File file  getPoints():List<Point> }](http://cs626520.vk.me/v626520502/330d/LUDkbrvBOx8.jpg)
+Возвращаемое значение представлено в виде интерфейса IResult
+
+![@startuml class AnalyzerFactory { getAnalyzer(analyzerName:String):IAnalyzer }  interface IAnalyzer { analyze(data:List<Point[]>):IResult }  interface IResult {  toJson():String  }  class DoubleResult{ toJson():String }  class PointResult{ toJson():String }  class ListResult{ toJson():String }  IResult<|-- DoubleResult IResult<|-- PointResult IResult<|-- ListResult    AnalyzerFactory --> IAnalyzer  IAnalyzer-->IResult](http://cs626520.vk.me/v626520502/337f/i1zMLxseWNU.jpg)
