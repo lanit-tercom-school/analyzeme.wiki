@@ -18,8 +18,10 @@
         //output:Example1 
         IRConf RConf2 = RConfFactory.getRConf(st2);
         System.out.println(RConf2.getName());
+        //output:Example2
         IRConf RConf3 = RConfFactory.getRConf(st3);
         System.out.println(RConf3.getName());
+        //output:Example3
     }
 
 ```
