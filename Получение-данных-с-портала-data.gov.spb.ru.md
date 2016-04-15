@@ -227,7 +227,7 @@
     row - Объект, содержащий значения атрибутов для данной строки
 
 **Запрос**
-`GET http://data.gov.spb.ru/api/v1/datasets/78/latest/data/`
+`GET http://data.gov.spb.ru/api/v1/datasets/78/versions/latest/data/`
 
 **Ответ**
 
