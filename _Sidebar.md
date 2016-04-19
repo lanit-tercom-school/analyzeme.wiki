@@ -8,6 +8,7 @@
 ### Architecture
  - [[URL]]
  - [[Классы - источники данных]]
+ - [[Добавление нового источника данных]]
  - [Analyzers](Architecture of analize function)
  - [[Analyzers (version 2)]]
  - [[Пользователи, проекты и файлы]]
