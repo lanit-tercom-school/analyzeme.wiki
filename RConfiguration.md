@@ -24,7 +24,7 @@
         //output: {"port":null,"rConfType":"RserveConf","name":"newRServe","host":null,"activeFlag":true}
         System.out.println(C2.toJSONObject().toString());
         //output: {"port":"8080","rConfType":"RserveConf","name":"example","host":"localhost","activeFlag":false}
-// присваиваем  C1 значение второй конфигурации
+// присваиваем  C1 значение конфигурации C2
         C1.assignment(C2);
         System.out.println(C1.isActive());
         //output: false
