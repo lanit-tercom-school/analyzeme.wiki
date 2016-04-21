@@ -40,6 +40,10 @@
 ![](http://www.plantuml.com:80/plantuml/png/XP11JiCm44NtEOMNgKflW2e1LIiGwgBq0eCz2PQcTcHFGA7AtN4cYTgagjZbvx__FJEQ84PrUF6ks89c7vfpjhgM-I9RgdDaOAjRLIABcHVM0QaF3jQLQWCCYqorcPQslkw0bOzsQBmqXFJxMWjhopeawLrCrYmz7M1coa192NIXtctanrTXrntoH3HxHmAnSVehU6T_qQXlRuq2O_hz-h1o-3F9TQd16a_ntEpXXFbm2fU-4oHb1WaP_u7goi1Tw66yi94BBmS5HDDjZlujUjUxibbLVvBLuwWxv0qMK1DFOXrv3pnYl87RFm00)
 
 ##Пример использования фабрики
+Пример json строк для фабрики 
+* FakeR `{"rConfType":"FakeRConf","name":"Example1","activeFlag":"true"}`
+* Renjin `{"rConfType":"RenjinConf","name":"Example2","activeFlag":"true"}`
+* Rserve `{"rConfType":"RserveConf","name":"Example3","activeFlag":"true","host":"localhost","port":"1099"}`
 
 ``` cpp
    public void run() {
