@@ -38,7 +38,46 @@
 ```
 ###Диаграмма фабрики и репозитория
 ![](http://www.plantuml.com:80/plantuml/png/XP11JiCm44NtEOMNgKflW2e1LIiGwgBq0eCz2PQcTcHFGA7AtN4cYTgagjZbvx__FJEQ84PrUF6ks89c7vfpjhgM-I9RgdDaOAjRLIABcHVM0QaF3jQLQWCCYqorcPQslkw0bOzsQBmqXFJxMWjhopeawLrCrYmz7M1coa192NIXtctanrTXrntoH3HxHmAnSVehU6T_qQXlRuq2O_hz-h1o-3F9TQd16a_ntEpXXFbm2fU-4oHb1WaP_u7goi1Tw66yi94BBmS5HDDjZlujUjUxibbLVvBLuwWxv0qMK1DFOXrv3pnYl87RFm00)
+##Пример работы с репозиторием
+По умолчанию в репозитории сохранены три активные конфигурации:
+* `FakeRConf` с именем _"FakeR"_
+* `RenjinConf` с именем _"Renjin"_
+* `RserveConf `с именем _"Rserve1_ и нулевыми портами и хостами
 
+
+####Получение всех настроек как Json строку.
+``` cpp
+System.out.println(RConfRepository.getRepo().allConfigurationsToJsonString());
+//[{"rConfType":"FakeRConf","name":"FakeR","activeFlag":true},{"rConfType":"RenjinConf","name":"Renjin","activeFlag":true},{"port":null,"rConfType":"RserveConf","name":"Rserve1","host":null,"activeFlag":true}]
+```
+####Добавление новых настроек
+``` cpp
+      FakeRConf RConf = new FakeRConf();
+      RConfRepository.getRepo().addRConf(RConf);
+```
+####Получение настройки по имени.
+``` cpp
+      IRConf RConf1 = RConfRepository.getRepo().getRConfByName("FakeR");
+```
+####Удаление  настройки по имени.
+``` cpp
+      RConfRepository.getRepo().deleteRConfByName("FakeR");
+```
+####Обновление настройки по имени.
+``` cpp
+      // json строка для обновления настройки
+      final String data = "{\"rConfType\":\"RserveConf\",\"name\":\"Example\",\"activeFlag\":true,\"host\":\"localhost\",\"port\":\"1099\"}";
+        // update RConf
+        RConfRepository.getRepo().updateRConfByName("Rserve1", data);
+```
+####Получение первой настройки RFake.
+``` cpp
+IRConf RConf = RConfRepository.getRepo().GetDefaultTestConfiguration();
+```
+####Получение первой не RFake настройки .
+``` cpp
+IRConf RConf = RConfRepository.getRepo().GetDefaultConfiguration();
+```
 ##Пример использования фабрики
 Пример json строк для фабрики 
 * FakeR `{"rConfType":"FakeRConf","name":"Example1","activeFlag":"true"}`
