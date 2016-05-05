@@ -26,6 +26,7 @@
  - [[RConfiguration]]
 
 ### Вычисляемые статистики
+ - [[Analyzers: [TEMPLATE]|https://github.com/lanit-tercom-school/analyzeme/wiki/Analyzers:-%5BTEMPLATE%5D]]
  - [[Общая схема вычисляемых функций]]
  - [[Линейный коэффициент корреляции]]
  - [[Уравнение линейной регрессии]]
