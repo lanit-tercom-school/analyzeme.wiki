@@ -16,6 +16,22 @@
 
 Папка **WEB-INF** уже содержит конкретные страницы в папке «views», которые тоже, в случае их большого количества, можно группировать, исходя из их функций. Помимо страниц, здесь же находится файл **web.xml**, собственно, описывающий основные параметры нашего веб-приложения. А так же — **mvc-dispatcher-servlet.xml**, выступающий, что ясно из названия, диспетчером. Подробнее про это можно прочитать [здесь](https://github.com/lanit-tercom-school/analyzeme/wiki/What-is-Servlet%3F).
 
+### WEB-INF/views/app.jsp
+
+Точка входа в Angular 2 приложение.
+
+### resources/theme/angular2app/lib/
+
+Папка со сторонними JS библиотеками.
+
+### resources/theme/angular2app/app/
+
+Папка с частями Angular 2 приложения:
+* **resources/theme/angular2app/app/*.service.js** - файл Angular 2 сервиса
+* **resources/theme/angular2app/app/*.component.js** - файл логики Angular 2 компонента
+* **resources/theme/angular2app/app/templates/*.component.html** - файл шаблона Angular 2 компонента
+* **resources/theme/angular2app/app/css/*.component.css** - файл стилей Angular 2 компонента
+
 ### java
 
 Здесь, на данный момент, у нас находятся только контроллеры для соответствующий страниц. Но впоследствии именно здесь будут располагаться и другие классы, отвечающие за логику приложения.
