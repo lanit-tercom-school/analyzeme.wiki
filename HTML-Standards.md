@@ -3,6 +3,8 @@
 ```cpp 
 <a href="address" class="btn btn-primary btn-lg"><span class="network-name">Name</span></a>
 ```
+
+Код зеленого цвета: #458235
 ![1](https://cloud.githubusercontent.com/assets/15158486/13036752/f5c73072-d380-11e5-93e1-f915b5f897d5.png)
 
 ### OK button
