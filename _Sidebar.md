@@ -6,6 +6,7 @@
  - [Html](HTML-Standards)
 
 ### Architecture
+ - [[Navigation]]
  - [[URL]]
  - [[Классы - источники данных]]
  - [[Добавление нового источника данных]]
