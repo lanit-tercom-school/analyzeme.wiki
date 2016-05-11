@@ -7,7 +7,7 @@
 
 ### Architecture
  - [[Navigation]]
- - [[URL]]
+ - [[REST API]]
  - [[Классы - источники данных]]
  - [[Добавление нового источника данных]]
  - [Analyzers](Architecture of analize function)
