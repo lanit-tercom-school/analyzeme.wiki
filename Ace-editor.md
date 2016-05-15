@@ -24,6 +24,10 @@
 ```cpp
   editor.session.setMode("ace/mode/r");
 ```
+Ввод строки в поле для редактирования:
+```cpp
+editor.insert("#some r code for example: \n a <- c(4,3,3,3,3,4,4,3,5,4,5,5) \n \n \n");
+```
 Нужно добавить это в стили страницы, чтобы недоступная для редактирования кода часть была например красной.
 ```cpp
 .readonly-highlight {
