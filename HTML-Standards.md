@@ -1,3 +1,13 @@
+### Шрифт
+Для текста используется шрифт Lato ([https://www.google.com/fonts/specimen/Lato](https://www.google.com/fonts/specimen/Lato))
+```html
+<link href="http://fonts.googleapis.com/css?family=Lato:300,400,700,300italic,400italic,700italic" rel="stylesheet" type="text/css"/>
+```
+Иконки берутся из набора Material Icons ([https://design.google.com/icons/](https://design.google.com/icons/))
+```html
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+```
+
 ### Button primary
 
 ```cpp 
