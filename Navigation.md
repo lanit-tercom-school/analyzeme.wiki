@@ -17,7 +17,7 @@
 
 Изменение настроек R обработчиков происходит по ссылке `./config`.
 
-Страница - `analyzeme\src\main\webapp\WEB-INF\views\rConf.jsp`
+Страница - `analyzeme\src\main\webapp\WEB-INF\views\config.jsp`
 
 ## Angular
 
