@@ -18,6 +18,7 @@
  - [[Angular 2 in JavaScript]]
  - [[Learning resources, etc.]]
  - [[Angular 2 приложение проектов]]
+ - [[Точка входа для более быстрой разработки Angular 2 приложения]]
 
 ### R
  - [[Java R classic integration]]
