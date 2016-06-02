@@ -25,12 +25,11 @@
 
 
 ### Анализ (Analyzers and R)
-Указанное работает пока только для .json
 Для того, чтобы изменить или уточнить эту часть API, см. `\src\main\java\com\analyzeme\controllers\AnalysisController.java`
 
 Что делает, метод + URL | Параметры |  Headers |ResponseText | Response Headers 
 --------------:|:--------------:|:--------------:|:--------------:|:--------------:
-Вызов заранее заданной функции\: GET `/file/{file_name}/` `{function_Type}` | {file_name} - уникальное имя файла в репозитории; {function_Type} - идентификатор функции | - | результат выполнения функции | -
+Вызов заранее заданной функции\: GET `/file/{user_id}/` `{project_id}/` `{reference_name}/` `{function_Type}` |  {user_id} - int > 0, уникальный идентификатор пользователя; {project_id} - String вида "project_number", уникальный (для пользователя) идентификатор проекта, {reference_name} - String уникальное имя файла в репозитории, {function_Type} - идентификатор функции | - | результат выполнения функции | -
 
 
 ### RConfController (репозиторий настроек)
