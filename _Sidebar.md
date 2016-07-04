@@ -14,6 +14,9 @@
  - [[Analyzers (version 2)]]
  - [[Пользователи, проекты и файлы]]
 
+### Выбор базы данных
+ - [[Firebase]]
+
 ### Angular 2
  - [[Angular 2 in JavaScript]]
  - [[Learning resources, etc.]]
