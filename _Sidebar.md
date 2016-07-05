@@ -16,6 +16,7 @@
 
 ### Выбор базы данных
  - [[Firebase]]
+ - [[MongoDb]]
 
 ### Angular 2
  - [[Angular 2 in JavaScript]]
