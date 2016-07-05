@@ -1,5 +1,3 @@
-## [Kolmogorov-Smirnov Test for two samples]
-
 ### TOC
 * [Описание](#summary)
  - [Назначение](#goal)
@@ -15,7 +13,7 @@ Suppose F_m(x) and G_n(x) are corresponding empirical distribution functions. Le
 
 ![](https://pp.vk.me/c631324/v631324459/374b5/YDuDQKhOzSg.jpg)
 
-The hypothesis that **F = G** is rejected at level **a**, if D_n,m > c(a), where value of the c(a) comes from the table below for each level **a**:
+The hypothesis that **F = G** is rejected at level **a**, if **D_n,m > c(a)**, where value of the c(a) comes from the table below for each level **a**:
 
 a|0.10|0.05|0.025|0.01|0.005|0.001
 |----|----|----|----|----|----|----|
