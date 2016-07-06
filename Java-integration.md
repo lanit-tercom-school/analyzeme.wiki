@@ -1,6 +1,6 @@
 **Способ 1. Коммуникация через Runtime класс**
 Используем Runtime класс, чтобы запустить процесс Matlab, с которым общаемся посредством потоки ввода и вывода.
-`
+```cpp
 import MatlabRuntimeInterface.*;
 
 public class Main {
@@ -19,4 +19,4 @@ catch (Exception e) {
 }
 }
 }
-`
+```
