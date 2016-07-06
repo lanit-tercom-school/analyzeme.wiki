@@ -1,5 +1,3 @@
-## Matlab
- - [[Java integration]]
 ## Development
 1. [[Project structure]]
 1. [[Heroku]]
