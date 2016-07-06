@@ -38,10 +38,12 @@ Firstly, D_nm should be calculated. To do so, we must find supremum of (F_m(x) -
 
 ![](https://pp.vk.me/c631324/v631324459/37982/K72xqDiovk0.jpg)
 
+{if image isn't loading, please refer to slide 19 of [2] }
+
 Then it should be multiplicated by the square root of (n * m / (n + m)). Afterwards, comparsion to c(a) should be conducted. Result of the comparison is the end result.
 
 ### Литература, ссылки <a name="links"></a>
-http://ocw.mit.edu/courses/mathematics/18-443-statistics-for-applications-fall-2006/lecture-notes/lecture14.pdf
-https://compscicenter.ru/media/slides/math_stat_2013_spring/2013_04_10_math_stat_2013_spring.pdf
+[1] http://ocw.mit.edu/courses/mathematics/18-443-statistics-for-applications-fall-2006/lecture-notes/lecture14.pdf
+[2] https://compscicenter.ru/media/slides/math_stat_2013_spring/2013_04_10_math_stat_2013_spring.pdf
 
 
