@@ -44,6 +44,7 @@ Then it should be multiplicated by the square root of (n * m / (n + m)). Afterwa
 
 ### Литература, ссылки <a name="links"></a>
 [1] http://ocw.mit.edu/courses/mathematics/18-443-statistics-for-applications-fall-2006/lecture-notes/lecture14.pdf
+
 [2] https://compscicenter.ru/media/slides/math_stat_2013_spring/2013_04_10_math_stat_2013_spring.pdf
 
 
