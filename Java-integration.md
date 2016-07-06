@@ -1,9 +1,9 @@
 **Способ 1. Коммуникация через Runtime класс**
 Используем Runtime класс, чтобы запустить процесс Matlab, с которым общаемся посредством потоки ввода и вывода.
 
-**Main.java. Первый сегмент**
+**Main.java. Сегмент 1**
 ```cpp
-public class testClass 
+public class Main 
 {
 	
 	public static void main(String[] args)
