@@ -9,11 +9,11 @@
 
 ### Описание <a name="summary"></a>
 Suppose we have two samples. Suppose the first sample **X_1,...,X_m** of size **m** has distribution function F(x) and the second sample **Y_1,...,Y_n** of size **n** has distribution function G(x) and we want to test if F = G.
-Suppose F_m(x) and G_n(x) are corresponding empirical distribution functions. Let us define statistic D_n,m:
+Suppose F_m(x) and G_n(x) are corresponding empirical distribution functions. Let us define statistic D_nm:
 
 ![](https://pp.vk.me/c631324/v631324459/374b5/YDuDQKhOzSg.jpg)
 
-The hypothesis that **F = G** is rejected at level **a**, if **D_n,m > c(a)**, where value of the c(a) comes from the table below for each level **a**:
+The hypothesis that **F = G** is rejected at level **a**, if **D_nm > c(a)**, where value of the c(a) comes from the table below for each level **a**:
 
 a|0.10|0.05|0.025|0.01|0.005|0.001
 |----|----|----|----|----|----|----|
@@ -34,8 +34,11 @@ Boolean value: true, if at given level two data sets seem to come from the same 
 
 ### Реализация/алгоритмы <a name="algorithms"></a>
 Algorithm is very straightforward; it comes from the mathematical definition.
+Firstly, D_nm should be calculated. To do so, we must find supremum of (F_m(x) - G_n(x)). To do so by definition seems complicated, so the following formulas should be used:
 
-D_n,m should be calculated, and then compared to c(a). Result of the comparison is the end result.
+![](https://pp.vk.me/c631324/v631324459/37982/K72xqDiovk0.jpg)
+
+Then it should be multiplicated by the square root of (n * m / (n + m)). Afterwards, comparsion to c(a) should be conducted. Result of the comparison is the end result.
 
 ### Литература, ссылки <a name="links"></a>
 http://ocw.mit.edu/courses/mathematics/18-443-statistics-for-applications-fall-2006/lecture-notes/lecture14.pdf
