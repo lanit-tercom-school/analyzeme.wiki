@@ -3,9 +3,10 @@
 
 **Main.java. Сегмент 1**
 ```cpp
+import matlabRuntimeInterface.*;
 public class Main 
 {
-	
+
 	public static void main(String[] args)
 	{
 		Engine engine = new matlabRuntimeInterface.Engine();
