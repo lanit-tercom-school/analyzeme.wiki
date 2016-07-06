@@ -43,7 +43,7 @@
  - [[Анализ временных рядов]]
  - [[Критерий Стьюдента]]
  - [[Analyzers: Kolmogorov Smirnov Test for two samples]]
- - [[Метод главных компонент (Principal Component Analysis, PCA)]]
+ - [[Анализ главных компонент (Principal Component Analysis, PCA)]]
 
 ### Источники данных
 - [[Получение данных с портала data.gov.spb.ru]]
