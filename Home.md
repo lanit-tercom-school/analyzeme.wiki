@@ -28,5 +28,11 @@
  4, 4, 4, 4
  5, 5, 5, 5
  ```
+3. .xls/.xlsx
+Первая строчка - названия колонок, остальные - данные. Названия колонок должны быть уникальны.  
+
+   Пример:   
+
+   [[https://github.com/lanit-tercom-school/analyzeme/blob/dev/wiki/images/excel_file_example.png|alt=exel]]
 
 [Примеры на google drive](https://drive.google.com/open?id=0BwmJLlYq8rzcR0lvVEVVSk9WV2s)
