@@ -29,7 +29,6 @@
  - [[Точка входа для более быстрой разработки Angular 2 приложения]]
 
 ### R
- - [[Линейная регрессия в R]]
  - [[Java R classic integration]]
  - [[Renjin (R in JVM)]]
  - [[R integration architecture]]
