@@ -23,10 +23,10 @@
 
 ### Вход <a name="input"></a>
 Безымянный одномерный вектор следующего формата: [*timeSeriesVector*, *coefficientOfFrequency*, *startPoint*, *startPointFrequency*]. Обозначения частей этого вектора прописаны в  [Требованияx к реализации](#requirements)
-
+(VECTOR_DOUBLE)
 ### Выход <a name="output"></a>
-Безымянный вектор длиной на 3 единицы меньший, чем входной.
-
+4 езымянных вектор длиной на 3 единицы меньший, чем входной.
+(VECTORS_DOUBLE)
 ### Требования <a name="requirements"></a>
 * На вход подается не больше 1-го вектора
 
