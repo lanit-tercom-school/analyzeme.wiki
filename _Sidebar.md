@@ -16,6 +16,7 @@
  - [[Критерий Стьюдента]]
  - [[Analyzers: Kolmogorov Smirnov Test for two samples]]
  - [[Анализ главных компонент (Principal Component Analysis, PCA)]]
+ - [[Показатель Ляпунова для временных рядов]]
 
 ## Architecture
  - [[Navigation]]
