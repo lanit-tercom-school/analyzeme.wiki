@@ -1,7 +1,7 @@
 [[https://github.com/lanit-tercom-school/analyzeme/blob/dev/wiki/images/CoreArray%20interfaces.png|alt=octocat]]
 Зеленым цветом указан язык, на котором реализована библиотека.
 
-Из картинки видно, что так или иначе придется ссылаться на CoreArray.
+Из картинки видно, что так или иначе придется ссылаться на CoreArray, других библиотек нет.
 
 У CoreArray есть две обертки, написанные автором- GDSFormat и gdsfmt.
 
