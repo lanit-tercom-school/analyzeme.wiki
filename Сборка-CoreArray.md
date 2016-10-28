@@ -13,17 +13,13 @@ https://github.com/CoreArray/GDSFormat
 
 
 Скачиваем Eclipse для c++, создаем в нем новый проект (с использованием cross gcc).  
-Нажимаем правой кнопкой по созданному проекту -> properties -> c/c++ build -> settings -> cross g++ linker -> libraries -> в library search path добавляем адрес папки с библиотеками (заканчивается на lib), в libraries добавляем CoreArray, ZLIB, LZ4. (GenoGDS мы вообще не используем, он довольно бесполезен и почему-то не подключается).   
-/*
-Напишу в течение недели.
-Пока положу сюда важные для статьи ссылки:
-http://linuxtortures.blogspot.ru/2012/02/shared-libraries-with-eclipse.html
-https://ubuntuforums.org/showthread.php?t=1873479
-*/
-
+Нажимаем правой кнопкой по созданному проекту -> properties -> c/c++ build -> settings -> cross g++ linker -> libraries -> в library search path добавляем адрес папки с библиотеками (заканчивается на lib), в libraries добавляем CoreArray, ZLIB, LZ4. (GenoGDS мы вообще не используем, он довольно бесполезен и почему-то не подключается).    
+Также в libraries надо добавить pthread (это важно).
 
 В начале кода подключаем через include заголовочный файл CoreArray.h из src/CoreArray.  
 В конце нужно положить скомпилированные библиотеки в /lib/ или куда-нибудь еще, где их найдет ldconfig, тогда программа сможет подключить библиотеки в рантайме.  
+
+Поздравляю, вы восхитительны!
 
 Вот makefile:
 
