@@ -16,23 +16,16 @@ GWASTools просто ссылается на gdsfmt, он включен в с
 Для связи 2 используется Rserve. (rJava плохо задокументирована и странно работает).
 
 
-Результаты скорости на бенчмарке вида (на Rserve код делает аналогичные вещи):
-
+Значения скорости на бенчмарке вида (на Rserve код делает аналогичные вещи):
 
 library(gdsfmt)
-
 library(tictoc)
 
 t<-as.numeric(Sys.time())
 
-invisible((genofile <- openfn.gds("c:/tercom/1000_genomes_eur.gds")))
-
-invisible((g <- read.gdsn(index.gdsn(genofile, "genotype"), start=c(1,1), count=c(50,1500))))
-
+invisible((genofile <- openfn.gds("1000gen.gds")))
+invisible((g <- read.gdsn(index.gdsn(genofile, "snp.position"), start=c(1), count=c(200000))))
 closefn.gds(genofile);
 
 print(as.numeric(Sys.time())-t,digits = 3)
 
-Связь 2: 0.01-0.013 sec;
-
-Связь 4: 0.002-0.003 sec;
