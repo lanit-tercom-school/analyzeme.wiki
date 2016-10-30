@@ -29,3 +29,7 @@ closefn.gds(genofile);
 
 print(as.numeric(Sys.time())-t,digits = 3)
 
+Связь 1: 0.006 - 0.007
+Связь 2: 
+Связь 3:
+Связь 4:
