@@ -1,4 +1,10 @@
 [[https://github.com/lanit-tercom-school/analyzeme/blob/dev/wiki/images/CoreArray%20interfaces.png|alt=octocat]]
+Скорости выполнения бенчмарка при использовании связей (бенчмарк ниже):  
+Связь 1: 0.006 - 0.008  
+Связь 2: 0.035 - 0.042  
+Связь 3: 0.006 - 0.007  
+Связь 4: 0.009 - 0.01  
+
 Зеленым цветом указан язык, на котором реализована библиотека.
 
 Стрелка значит "A использует библиотеку B (через мост / напрямую)"
@@ -14,7 +20,7 @@ GWASTools просто ссылается на gdsfmt, он включен в с
 Для связи 2 используется Rserve. (rJava плохо задокументирована и странно работает).
 
 
-Значения скорости на бенчмарке вида (на Rserve/GDSFormat/JNI-GDSFormat код делает аналогичные вещи):
+Бенчмарк (на Rserve/GDSFormat/JNI-GDSFormat код делает аналогичные вещи):
 
 library(gdsfmt)
 library(tictoc)
@@ -26,8 +32,3 @@ invisible((g <- read.gdsn(index.gdsn(genofile, "snp.position"), start=c(1), coun
 closefn.gds(genofile);
 
 print(as.numeric(Sys.time())-t,digits = 3)
-
-Связь 1: 0.006 - 0.008  
-Связь 2: 0.035 - 0.042  
-Связь 3: 0.006 - 0.007  
-Связь 4: 0.009 - 0.01
