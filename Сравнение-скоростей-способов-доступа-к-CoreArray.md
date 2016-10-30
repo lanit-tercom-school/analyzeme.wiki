@@ -22,16 +22,16 @@ GWASTools просто ссылается на gdsfmt, он включен в с
 
 Бенчмарк (на Rserve/GDSFormat/JNI-GDSFormat код делает аналогичные вещи):
 
-library(gdsfmt)
-library(tictoc)
+    library(gdsfmt)
+    library(tictoc)
 
-t<-as.numeric(Sys.time())
+    t<-as.numeric(Sys.time())
 
-invisible((genofile <- openfn.gds("1000gen.gds")))
-invisible((g <- read.gdsn(index.gdsn(genofile, "snp.position"), start=c(1), count=c(200000))))
-closefn.gds(genofile);
+    invisible((genofile <- openfn.gds("1000gen.gds")))
+    invisible((g <- read.gdsn(index.gdsn(genofile, "snp.position"), start=c(1), count=c(200000))))
+    closefn.gds(genofile);
 
-print(as.numeric(Sys.time())-t,digits = 3)
+    print(as.numeric(Sys.time())-t,digits = 3)
 
 
 Комментарий к бенчмарку:
