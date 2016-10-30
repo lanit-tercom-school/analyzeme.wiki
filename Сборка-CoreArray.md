@@ -25,7 +25,7 @@ https://github.com/CoreArray/GDSFormat
 
 Вот makefile:
 
-'''
+`
 ## This file is part of CoreArray.
 ##
 ## CoreArray is free software: you can redistribute it and/or modify it
@@ -246,4 +246,4 @@ xxhash.o:
 GenoGDS.o: GenoGDS/GenoGDS.h GenoGDS/GenoGDS.cpp
 	$(CXX) $(CXXFLAGS) $(INC_COREARRAY) GenoGDS/GenoGDS.h GenoGDS/GenoGDS.cpp -c -Wall -Werror -fpic
 
-'''
+`
