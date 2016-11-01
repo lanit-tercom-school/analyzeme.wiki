@@ -1,6 +1,49 @@
 Пусть у нас будет класс JGDS.  
 Все его методы статические.  
-Вот список его публичных методов- они практически дублируют методы, описанные в файлах gdsfmt-main.r и methods.r библиотеки Gdsfmt (но мы заменяем точки на нижнее подчеркивание).   
+Вот список его публичных методов- они практически дублируют методы, описанные в файлах gdsfmt-main.r и methods.r библиотеки Gdsfmt (но мы заменяем точки на нижнее подчеркивание).  
+createfn_gds  
+openfn_gds  
+closefn_gds  
+sync_gds  
+cleanup_gds  
+showfile_gds  
+diagnosis_gds  
+cnt_gdsn  
+name_gdsn  
+rename_gdsn  
+ls_gdsn  
+index_gdsn  
+getfolder_gdsn  
+objdesp_gdsn  
+add_gdsn  
+addfolder_gdsn  
+addfile_gdsn  
+getfile_gdsn  
+delete_gdsn  
+put_attr_gdsn  
+get_attr_gdsn  
+delete_attr_gdsn  
+compression_gdsn  
+readmode_gdsn  
+setdim_gdsn  
+permdim_gdsn  
+append_gdsn  
+read_gdsn  
+readex_gdsn  
+apply_gdsn  
+clusterApply_gdsn  
+write_gdsn  
+assign_gdsn  
+cache_gdsn  
+moveto_gdsn  
+copyto_gdsn  
+is_element_gdsn  
+digest_gdsn  
+summarize_gdsn  
+lasterr_gds  
+system_gds  
+print_gds_class  
+print_gdsn_class    
 У него есть также приватные методы, их список ниже. Эти методы нужны для написания кода публичных методов.  
 Они делятся на три класса:
 ### Класс 1: Функции, которых нет в Java и их надо будет реализовать:  
