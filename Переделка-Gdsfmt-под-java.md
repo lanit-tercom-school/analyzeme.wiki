@@ -8,6 +8,25 @@ as.data.frame
 
 match.arg
 
+Класс Cluster  
+
+parallel::splitIndices   
+
+parallel::clusterApply  
+
+gdsApplySetStart  
+
+gdsApplyCall  
+
+gdsObjWriteAll  
+
+gdsObjWriteData  
+
+gdsAssign  
+
+
+
+
 ### Функции, которых нет в Java, но их можно не реализовывать:    
 
 setOldClass и setMethod, names и class, attr // судя по всему, какие-то R'овские костыли, должно в теории заменяться обычным java-ооп.  
@@ -31,6 +50,16 @@ identical
 rep  
 
 match.fun // вместо функции можно передавать обьект, хранящий эту функцию (это единственная его цель)
+
+sapply  
+
+.Platform$OS.type  
+
+prod  
+
+
+
+
 
 ### Функции, которые мы обьявляем как native и не реализуем их (вызываем их из JNI): 
 
@@ -100,6 +129,15 @@ gdsObjReadExData
 
 gdsDataFmt  
 
+gdsApplySetStart
+
+gdsApplyCall  
+
+gdsApplyCreateSelection  
+
+gdsCache  
+
+gdsMoveTo  
 
 
 
