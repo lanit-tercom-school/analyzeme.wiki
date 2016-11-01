@@ -27,7 +27,9 @@ gdsAssign
 
 
 
-### Функции, которых нет в Java, но их можно не реализовывать:    
+### Функции, которых нет в Java, но их можно не реализовывать:   
+
+Если какая-либо функция R не попала ни в один класс, то она принадлежит этому. 
 
 setOldClass и setMethod, names и class, attr // судя по всему, какие-то R'овские костыли, должно в теории заменяться обычным java-ооп.  
 
@@ -39,7 +41,7 @@ invisible() //надо спросить у кого-нибудь, что зна�
 
 seq_along  
 
-print // может быть, реализовывать все-таки придется  
+print,paste // может быть, реализовывать все-таки придется  
 
 missing  
 
@@ -57,6 +59,19 @@ sapply
 
 prod  
 
+intersect  
+
+unname  
+
+stop  
+
+getOption  
+
+requireNamespace  
+
+crayon просто выбрасываем  
+
+cat  
 
 
 
@@ -139,5 +154,22 @@ gdsCache
 
 gdsMoveTo  
 
+gdsCopyTo  
 
+gdsIsElement  
 
+gdsDigest  
+
+gdsSummary  
+
+gdsLastErrGDS  
+
+gdsSystem  
+
+gdsFileSize  
+
+gdsFmtSize
+
+gdsNodeValid  
+
+Если какая- либо функция, вызываемая через .Call тут не указана, то я ее пропустил, но она относится к этому классу.
