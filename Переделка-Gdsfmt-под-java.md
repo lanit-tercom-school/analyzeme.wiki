@@ -129,13 +129,9 @@ cat
 
 **Аргументы указанных функций можно посмотреть в исходниках CoreArray, мы возьмем Java аналоги для JNI типов (т.е. для jint берем int и так далее)**  
 
-gdsCreateGDS  
-
 gdsOpenGDS  
 
 gdsCloseGDS  
-
-gdsSyncGDS  
 
 gdsTidyUp  
 
@@ -149,8 +145,6 @@ gdsNodeChildCnt
 
 gdsNodeName  
 
-gdsRenameNode  
-
 gdsNodeEnumName  
 
 gdsNodeIndex  
@@ -159,33 +153,13 @@ gdsGetFolder
 
 gdsNodeObjDesp  
 
-gdsAddNode  
-
-gdsAddFolder  
-
-gdsAddFile  
-
 gdsGetFile  
 
-gdsDeleteNode  
-
-gdsPutAttr2  
-
-gdsPutAttr  
-
 gdsGetAttr  
-
-gdsDeleteAttr  
 
 gdsObjCompress  
 
 gdsObjCompressClose  
-
-gdsObjSetDim  
-
-gdsObjAppend  
-
-gdsObjAppend2  
 
 gdsObjReadData  
 
@@ -193,7 +167,7 @@ gdsObjReadExData
 
 gdsDataFmt  
 
-gdsApplySetStart
+gdsApplySetStart  
 
 gdsApplyCall  
 
@@ -201,30 +175,16 @@ gdsApplyCreateSelection
 
 gdsCache  
 
-gdsMoveTo  
-
-gdsCopyTo  
-
 gdsIsElement  
-
-gdsDigest  
 
 gdsSummary  
 
-gdsLastErrGDS  
+gdsLastErrGDS
 
 gdsSystem  
 
 gdsFileSize  
 
-gdsFmtSize
+gdsFmtSize  
 
-gdsNodeValid   
-
-gdsObjWriteAll  
-
-gdsObjWriteData  
-
-gdsAssign  
-
-Если какая- либо функция, вызываемая через .Call тут не указана, то я ее пропустил, но она относится к этому классу.
+gdsNodeValid  
