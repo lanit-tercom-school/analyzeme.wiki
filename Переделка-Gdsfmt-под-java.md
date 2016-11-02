@@ -1,14 +1,11 @@
 Пусть у нас будет класс JGDS.  
 Все его методы статические.  
 Вот список его публичных методов- они практически дублируют методы, описанные в файлах gdsfmt-main.r и methods.r библиотеки Gdsfmt (но мы заменяем точки на нижнее подчеркивание).  
-
-createfn_gds  
+Тут перечислены не все методы оттуда, потому что мы будем реализовать только чтение из этих файлов, а не чтение/запись.
 
 openfn_gds  
 
 closefn_gds  
-
-sync_gds  
 
 cleanup_gds  
 
@@ -20,8 +17,6 @@ cnt_gdsn
 
 name_gdsn  
 
-rename_gdsn  
-
 ls_gdsn  
 
 index_gdsn  
@@ -30,31 +25,13 @@ getfolder_gdsn
 
 objdesp_gdsn  
 
-add_gdsn  
-
-addfolder_gdsn  
-
-addfile_gdsn  
-
 getfile_gdsn  
-
-delete_gdsn  
-
-put_attr_gdsn  
 
 get_attr_gdsn  
 
-delete_attr_gdsn  
+compression_gdsn  (?)  
 
-compression_gdsn  
-
-readmode_gdsn  
-
-setdim_gdsn  
-
-permdim_gdsn  
-
-append_gdsn  
+readmode_gdsn   (?)  
 
 read_gdsn  
 
@@ -62,21 +39,11 @@ readex_gdsn
 
 apply_gdsn  
 
-clusterApply_gdsn  
-
-write_gdsn  
-
-assign_gdsn  
+clusterApply_gdsn  (для нее надо будет реализовать класс Кластер или что-то вроде того)
 
 cache_gdsn  
 
-moveto_gdsn  
-
-copyto_gdsn  
-
 is_element_gdsn  
-
-digest_gdsn  
 
 summarize_gdsn  
 
