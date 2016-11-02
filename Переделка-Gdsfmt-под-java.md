@@ -61,8 +61,6 @@ print_gdsn_class
 
 stopifnot(boolean array of variable size) // при невыполнении заданных условий можно просто выкидывать JGdsfmtException, где пишется, что n- ное условие не выполняется  
 
-normalizePath // https://stat.ethz.ch/R-manual/R-devel/library/base/html/normalizePath.html  
-
 as.data.frame  
 
 match.arg
@@ -73,22 +71,14 @@ parallel::splitIndices
 
 parallel::clusterApply  
 
-gdsApplySetStart  
-
-gdsApplyCall  
-
-gdsObjWriteAll  
-
-gdsObjWriteData  
-
-gdsAssign  
-
-
 
 
 ###  Класс 2: Функции, которых нет в Java, но их можно не реализовывать:   
 
+
 Если какая-либо функция R не попала ни в один класс, то она принадлежит этому. 
+
+normalizePath // встречается в коде только раз.  
 
 setOldClass и setMethod, names и class, attr // судя по всему, какие-то R'овские костыли, должно в теории заменяться обычным java-ооп.  
 
@@ -229,6 +219,12 @@ gdsFileSize
 
 gdsFmtSize
 
-gdsNodeValid  
+gdsNodeValid   
+
+gdsObjWriteAll  
+
+gdsObjWriteData  
+
+gdsAssign  
 
 Если какая- либо функция, вызываемая через .Call тут не указана, то я ее пропустил, но она относится к этому классу.
