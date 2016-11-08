@@ -4,63 +4,63 @@
 Вот список его публичных методов- они практически дублируют методы, описанные в файлах gdsfmt-main.r и methods.r библиотеки Gdsfmt (но мы заменяем точки на нижнее подчеркивание).  
 Тут перечислены не все методы оттуда, потому что мы будем реализовать только чтение из этих файлов, а не чтение/запись.
 
-`* openfn_gds  `
+* ` openfn_gds  `
 
-`* closefn_gds  `
+* ` closefn_gds  `
 
-`* cleanup_gds  `
+* ` cleanup_gds  `
 
-`* showfile_gds  `
+* ` showfile_gds  `
 
-`* diagnosis_gds  `
+* ` diagnosis_gds  `
 
-`* cnt_gdsn  `
+* ` cnt_gdsn  `
 
-`* name_gdsn  `
+* ` name_gdsn  `
 
-`* ls_gdsn  `
+* ` ls_gdsn  `
 
-`* index_gdsn  `
+* ` index_gdsn  `
 
-`* getfolder_gdsn  `
+* ` getfolder_gdsn  `
 
-`* objdesp_gdsn  `
+* ` objdesp_gdsn  `
 
-`* getfile_gdsn  `
+* ` getfile_gdsn  `
 
-`* get_attr_gdsn  `
+* ` get_attr_gdsn  `
 
-`* compression_gdsn  //?`
+* ` compression_gdsn  //?`
 
-`* readmode_gdsn   //? `
+* ` readmode_gdsn   //? `
 
-`* read_gdsn  `
+* ` read_gdsn  `
 
-`* readex_gdsn  `
+* ` readex_gdsn  `
 
-`* apply_gdsn  `
+* ` apply_gdsn  `
 
-`* clusterApply_gdsn //для нее надо будет реализовать класс Кластер или что-то вроде того`
+* ` clusterApply_gdsn //для нее надо будет реализовать класс Кластер или что-то вроде того`
 
-`* cache_gdsn  `
+* ` cache_gdsn  `
 
-`* is_element_gdsn  `
+* ` is_element_gdsn  `
 
-`* summarize_gdsn  `
+* ` summarize_gdsn  `
 
-`* lasterr_gds  `
+* ` lasterr_gds  `
 
-`* system_gds  `
+* ` system_gds  `
 
-`* print_gds_class  `
+* ` print_gds_class  `
 
-`* print_gdsn_class    `
+* ` print_gdsn_class    `
 
-`* _get  `
+* ` _get  `
 
-`* _view_dim2  `
+* ` _view_dim2  `
 
-`* _view_dim  `
+* ` _view_dim  `
 
 У него есть также приватные методы, их список ниже. Эти методы нужны для написания кода публичных методов.  
 Они делятся на три класса:
