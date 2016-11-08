@@ -1,4 +1,3 @@
-/*еще не закончено*/
 Пусть у нас будет класс JGDS.  
 Все его методы статические.  
 Вот список его публичных методов- они практически дублируют методы, описанные в файлах gdsfmt-main.r и methods.r библиотеки Gdsfmt (но мы заменяем точки на нижнее подчеркивание).  
@@ -30,9 +29,9 @@
 
 * ` get_attr_gdsn  `
 
-* ` compression_gdsn  //?`
+* ` compression_gdsn`  //?
 
-* ` readmode_gdsn   //? `
+* ` readmode_gdsn`   //? 
 
 * ` read_gdsn  `
 
@@ -40,7 +39,7 @@
 
 * ` apply_gdsn  `
 
-* ` clusterApply_gdsn //для нее надо будет реализовать класс Кластер или что-то вроде того`
+* ` clusterApply_gdsn ` //для нее надо будет реализовать класс Кластер или что-то вроде того
 
 * ` cache_gdsn  `
 
@@ -66,17 +65,17 @@
 Они делятся на три класса:
 ### Класс 1: Функции, которых нет в Java и их надо будет реализовать:  
 
-* stopifnot(boolean array of variable size) // при невыполнении заданных условий можно просто выкидывать JGdsfmtException, где пишется, что n- ное условие не выполняется  
+* `stopifnot(boolean array of variable size)` // при невыполнении заданных условий можно просто выкидывать JGdsfmtException, где пишется, что n- ное условие не выполняется  
 
-* as.data.frame  
+* `as.data.frame ` 
 
-* match.arg
+* `match.arg`
 
-* Класс Cluster  
+* Класс `Cluster`  
 
-* parallel::splitIndices   
+* `parallel::splitIndices`   
 
-* parallel::clusterApply  
+* `parallel::clusterApply`  
 
 
 
