@@ -4,79 +4,79 @@
 Вот список его публичных методов- они практически дублируют методы, описанные в файлах gdsfmt-main.r и methods.r библиотеки Gdsfmt (но мы заменяем точки на нижнее подчеркивание).  
 Тут перечислены не все методы оттуда, потому что мы будем реализовать только чтение из этих файлов, а не чтение/запись.
 
-openfn_gds  
+* openfn_gds  
 
-closefn_gds  
+* closefn_gds  
 
-cleanup_gds  
+* cleanup_gds  
 
-showfile_gds  
+* showfile_gds  
 
-diagnosis_gds  
+* diagnosis_gds  
 
-cnt_gdsn  
+* cnt_gdsn  
 
-name_gdsn  
+* name_gdsn  
 
-ls_gdsn  
+* ls_gdsn  
 
-index_gdsn  
+* index_gdsn  
 
-getfolder_gdsn  
+* getfolder_gdsn  
 
-objdesp_gdsn  
+* objdesp_gdsn  
 
-getfile_gdsn  
+* getfile_gdsn  
 
-get_attr_gdsn  
+* get_attr_gdsn  
 
-compression_gdsn  (?)  
+* compression_gdsn  (?)  
 
-readmode_gdsn   (?)  
+* readmode_gdsn   (?)  
 
-read_gdsn  
+* read_gdsn  
 
-readex_gdsn  
+* readex_gdsn  
 
-apply_gdsn  
+* apply_gdsn  
 
-clusterApply_gdsn  (для нее надо будет реализовать класс Кластер или что-то вроде того)
+* clusterApply_gdsn  (для нее надо будет реализовать класс Кластер или что-то вроде того)
 
-cache_gdsn  
+* cache_gdsn  
 
-is_element_gdsn  
+* is_element_gdsn  
 
-summarize_gdsn  
+* summarize_gdsn  
 
-lasterr_gds  
+* lasterr_gds  
 
-system_gds  
+* system_gds  
 
-print_gds_class  
+* print_gds_class  
 
-print_gdsn_class    
+* print_gdsn_class    
 
-_get  
+* _get  
 
-_view_dim2  
+* _view_dim2  
 
-_view_dim  
+* _view_dim  
 
-У него есть также приватные методы, их список ниже. Эти методы нужны для написания кода публичных методов.  
-Они делятся на три класса:
-### Класс 1: Функции, которых нет в Java и их надо будет реализовать:  
+* У него есть также приватные методы, их список ниже. Эти методы нужны для написания кода публичных методов.  
+* Они делятся на три класса:
+* ### Класс 1: Функции, которых нет в Java и их надо будет реализовать:  
 
-stopifnot(boolean array of variable size) // при невыполнении заданных условий можно просто выкидывать JGdsfmtException, где пишется, что n- ное условие не выполняется  
+* stopifnot(boolean array of variable size) // при невыполнении заданных условий можно просто выкидывать JGdsfmtException, где пишется, что n- ное условие не выполняется  
 
-as.data.frame  
+* as.data.frame  
 
-match.arg
+* match.arg
 
-Класс Cluster  
+* Класс Cluster  
 
-parallel::splitIndices   
+* parallel::splitIndices   
 
-parallel::clusterApply  
+* parallel::clusterApply  
 
 
 
@@ -85,49 +85,49 @@ parallel::clusterApply
 
 Если какая-либо функция R не попала ни в один класс, то она принадлежит этому. 
 
-normalizePath // встречается в коде только раз.  
+* normalizePath // встречается в коде только раз.  
 
-setOldClass и setMethod, names и class, attr // судя по всему, какие-то R'овские костыли, должно в теории заменяться обычным java-ооп.  
+* setOldClass и setMethod, names и class, attr // судя по всему, какие-то R'овские костыли, должно в теории заменяться обычным java-ооп.  
 
-file(filename, "wb") из createfn.gds  // как я понял, просто создает файл  
+* file(filename, "wb") из createfn.gds  // как я понял, просто создает файл  
 
-inherits // http://stackoverflow.com/questions/3504870/how-to-test-if-one-java-class-extends-another-at-runtime  
+* inherits // http://stackoverflow.com/questions/3504870/how-to-test-if-one-java-class-extends-another-at-runtime  
 
-invisible() //надо спросить у кого-нибудь, что значит invisible без аргументов, как например в closefn.gds  
+* invisible() //надо спросить у кого-нибудь, что значит invisible без аргументов, как например в closefn.gds  
 
-seq_along  
+* seq_along  
 
-print,paste // может быть, реализовывать все-таки придется  
+* print,paste // может быть, реализовывать все-таки придется  
 
-missing  
+* missing  
 
-sprintf  
+* sprintf  
 
-identical  
+* identical  
 
-rep  
+* rep  
 
-match.fun // вместо функции можно передавать обьект, хранящий эту функцию (это единственная его цель)
+* match.fun // вместо функции можно передавать обьект, хранящий эту функцию (это единственная его цель)
 
-sapply  
+* sapply  
 
-.Platform$OS.type  
+* .Platform$OS.type  
 
-prod  
+* prod  
 
-intersect  
+* intersect  
 
-unname  
+* unname  
 
-stop  
+* stop  
 
-getOption  
+* getOption  
 
-requireNamespace  
+* requireNamespace  
 
-crayon просто выбрасываем  
+* crayon просто выбрасываем  
 
-cat  
+* cat  
 
 
 ### Класс 3:  Функции, которые мы обьявляем как native и не реализуем их (вызываем их из c++ через JNI):  
