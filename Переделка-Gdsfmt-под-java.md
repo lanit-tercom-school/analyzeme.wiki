@@ -84,49 +84,49 @@
 
 Если какая-либо функция R не попала ни в один класс, то она принадлежит этому. 
 
-* normalizePath // встречается в коде только раз.  
+* `normalizePath` // встречается в коде только раз.  
 
-* setOldClass и setMethod, names и class, attr // судя по всему, какие-то R'овские костыли, должно в теории заменяться обычным java-ооп.  
+* `setOldClass` и `setMethod`, `names` и `class`, `attr` // судя по всему, какие-то R'овские костыли, должно в теории заменяться обычным java-ооп.  
 
-* file(filename, "wb") из createfn.gds  // как я понял, просто создает файл  
+* `file(filename, "wb")` из createfn.gds  // как я понял, просто создает файл  
 
-* inherits // http://stackoverflow.com/questions/3504870/how-to-test-if-one-java-class-extends-another-at-runtime  
+* `inherits` // http://stackoverflow.com/questions/3504870/how-to-test-if-one-java-class-extends-another-at-runtime  
 
-* invisible() //надо спросить у кого-нибудь, что значит invisible без аргументов, как например в closefn.gds  
+* `invisible` //надо спросить у кого-нибудь, что значит invisible без аргументов, как например в closefn.gds  
 
-* seq_along  
+* `seq_along`  
 
-* print,paste // может быть, реализовывать все-таки придется  
+* `print,paste` // может быть, реализовывать все-таки придется  
 
-* missing  
+* `missing`  
 
-* sprintf  
+* `sprintf`  
 
-* identical  
+* `identical`  
 
-* rep  
+* `rep`  
 
-* match.fun // вместо функции можно передавать обьект, хранящий эту функцию (это единственная его цель)
+* `match.fun` // вместо функции можно передавать обьект, хранящий эту функцию (это единственная его цель)
 
-* sapply  
+* `sapply`  
 
-* .Platform$OS.type  
+* `.Platform$OS.type`  
 
-* prod  
+* `prod`  
 
-* intersect  
+* `intersect`  
 
-* unname  
+* `unname`  
 
-* stop  
+* `stop`  
 
-* getOption  
+* `getOption`  
 
-* requireNamespace  
+* `requireNamespace`  
 
-* crayon просто выбрасываем  
+* `crayon` просто выбрасываем  
 
-* cat  
+* `cat`  
 
 
 ### Класс 3:  Функции, которые мы обьявляем как native и не реализуем их:    
