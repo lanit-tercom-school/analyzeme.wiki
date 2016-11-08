@@ -136,62 +136,62 @@ cat
 
 **Аргументы указанных функций можно посмотреть в исходниках CoreArray, мы возьмем Java аналоги для JNI типов (т.е. для jint берем int и так далее)**  
 
-`gdsOpenGDS  `
+* `gdsOpenGDS  `
 
-`gdsCloseGDS  `
+* `gdsCloseGDS  `
 
-`gdsTidyUp  `
+* `gdsTidyUp  `
 
-`gdsGetConnection  `
+* `gdsGetConnection  `
 
-`gdsDiagInfo  `
+* `gdsDiagInfo  `
 
-`gdsDiagInfo2  `
+* `gdsDiagInfo2  `
 
-`gdsNodeChildCnt  `
+* `gdsNodeChildCnt  `
 
-`gdsNodeName  `
+* `gdsNodeName  `
 
-`gdsNodeEnumName  `
+* `gdsNodeEnumName  `
 
-`gdsNodeIndex  `
+* `gdsNodeIndex  `
 
-`gdsGetFolder  `
+* `gdsGetFolder  `
 
-`gdsNodeObjDesp  `
+* `gdsNodeObjDesp  `
 
-`gdsGetFile  `
+* `gdsGetFile  `
 
-`gdsGetAttr  `
+* `gdsGetAttr  `
 
-`gdsObjCompress  `
+* `gdsObjCompress  `
 
-`gdsObjCompressClose  `
+* `gdsObjCompressClose  `
 
-`gdsObjReadData  `
+* `gdsObjReadData  `
 
-`gdsObjReadExData  `
+* `gdsObjReadExData  `
 
-`gdsDataFmt  `
+* `gdsDataFmt  `
 
-`gdsApplySetStart  `
+* `gdsApplySetStart  `
 
-`gdsApplyCall  `
+* `gdsApplyCall  `
 
-`gdsApplyCreateSelection  `
+* `gdsApplyCreateSelection  `
 
-`gdsCache  `
+* `gdsCache  `
 
-`gdsIsElement  `
+* `gdsIsElement  `
 
-`gdsSummary  `
+* `gdsSummary  `
 
-`gdsLastErrGDS`
+* `gdsLastErrGDS`
 
-`gdsSystem  `
+* `gdsSystem  `
 
-`gdsFileSize  `
+* `gdsFileSize  `
 
-`gdsFmtSize  `
+* `gdsFmtSize  `
 
-`gdsNodeValid  `
+* `gdsNodeValid  `
