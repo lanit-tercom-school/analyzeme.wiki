@@ -64,3 +64,10 @@
 3. [[Сравнение скоростей способов доступа к CoreArray]]
 4. [[Переделка Gdsfmt под java]]
 5. [[Разбор структуры файла из центра биоинформатики]]
+
+## Институт биоинформатики
+ * [[ТЗ от института биоинформатики]]
+ * [О генетическом смысле данных](https://github.com/lanit-tercom-school/analyzeme/blob/dev/doc/bioinfo/gen_meaning.pdf)
+
+### Темы:
+1. [Классические категориальные тесты на независимость](https://github.com/lanit-tercom-school/analyzeme/blob/dev/doc/bioinfo/1-categ_tests.pdf)
